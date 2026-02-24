@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HOOD — Own Your Street</title>
+  <meta name="description"
+    content="HOOD is a Gen-Z streetwear brand redefining bold, aesthetic, and trendy urban fashion." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ========== Preloader ========== -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-logo">HOOD</div>
+    <div class="preloader-bar"></div>
+  </div>
+
+  <!-- ========== Navbar ========== -->
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="nav-logo">HOOD</a>
+    <div class="nav-hamburger" id="navHamburger">
+      <span></span><span></span><span></span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ========== Hero Section ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <canvas id="particles-canvas"></canvas>
+    <div class="hero-content">
+      <h1 class="hero-title">HOOD</h1>
+      <p class="hero-tagline">Own Your Street</p>
+      <div class="hero-cta">
+        <a href="shop.html" class="btn-primary">Shop Now</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="mouse"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ========== Brand Logos Strip ========== -->
+  <section class="brands-strip reveal">
+    <p class="section-label" style="text-align:center; margin-bottom: 32px;">Brands We Carry</p>
+    <div class="brands-logos">
+      <!-- Nike logo -->
+      <div class="brand-logo-item">
+        <svg viewBox="0 0 100 35" fill="currentColor" width="80">
+          <path
+            d="M21.2 35C15.3 35 10.3 32.5 8.7 29.2L0 5.1C0 5.1 11.7 0 24.5 0C37.3 0 46.7 6.4 46.7 6.4L28.9 25.7C26.4 28.7 23.2 30.7 21.2 35Z"
+            opacity="0.9" />
+        </svg>
+        <span>Nike</span>
+      </div>
+      <!-- Adidas logo -->
+      <div class="brand-logo-item">
+        <svg viewBox="0 0 100 60" fill="currentColor" width="70">
+          <rect x="5" y="40" width="18" height="20" rx="2" />
+          <rect x="28" y="25" width="18" height="35" rx="2" />
+          <rect x="51" y="10" width="18" height="50" rx="2" />
+        </svg>
+        <span>Adidas</span>
+      </div>
+      <!-- Puma logo -->
+      <div class="brand-logo-item">
+        <svg viewBox="0 0 100 50" fill="currentColor" width="70">
+          <path
+            d="M10 45 Q15 20 35 15 Q50 10 60 20 Q65 25 70 20 Q80 10 90 5 L85 15 Q75 25 65 30 Q55 35 45 32 Q30 28 20 38 Z"
+            opacity="0.9" />
+        </svg>
+        <span>Puma</span>
+      </div>
+      <!-- Jordan logo -->
+      <div class="brand-logo-item">
+        <svg viewBox="0 0 50 50" fill="currentColor" width="55">
+          <circle cx="25" cy="10" r="5" />
+          <path d="M25 15 L20 30 L15 30 L10 45 L20 38 L25 45 L30 38 L40 45 L35 30 L30 30 Z" />
+        </svg>
+        <span>Jordan</span>
+      </div>
+      <!-- HOOD own brand -->
+      <div class="brand-logo-item brand-logo-hood">
+        <span class="hood-logo-text">HOOD</span>
+        <span>HOOD™</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Marquee Banner ========== -->
+  <div class="marquee-banner">
+    <div class="marquee-track">
+      <span>Nike</span><span>✦</span>
+      <span>Adidas</span><span>✦</span>
+      <span>Puma</span><span>✦</span>
+      <span>Jordan</span><span>✦</span>
+      <span>Streetwear</span><span>✦</span>
+      <span>Hoodies</span><span>✦</span>
+      <span>Sneakers</span><span>✦</span>
+      <span>Oversized</span><span>✦</span>
+      <span>Nike</span><span>✦</span>
+      <span>Adidas</span><span>✦</span>
+      <span>Puma</span><span>✦</span>
+      <span>Jordan</span><span>✦</span>
+      <span>Streetwear</span><span>✦</span>
+      <span>Hoodies</span><span>✦</span>
+      <span>Sneakers</span><span>✦</span>
+      <span>Oversized</span><span>✦</span>
+    </div>
+  </div>
+
+  <!-- ========== Featured Collection ========== -->
+  <section class="section" id="featured">
+    <div class="reveal">
+      <p class="section-label">New Arrivals</p>
+      <h2 class="section-title">Featured Drops</h2>
+    </div>
+    <div class="featured-grid">
+      <div class="featured-card reveal">
+        <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&h=800&fit=crop"
+          alt="HOOD Oversized Hoodie" />
+        <div class="featured-card-info">
+          <h3>Shadow Hoodie</h3>
+          <p>Oversized comfort meets street edge</p>
+        </div>
+      </div>
+      <div class="featured-card reveal">
+        <img src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=600&h=800&fit=crop"
+          alt="HOOD Cargo Pants" />
+        <div class="featured-card-info">
+          <h3>Neon Cargos</h3>
+          <p>Utility pockets. Unlimited style.</p>
+        </div>
+      </div>
+      <div class="featured-card reveal">
+        <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=600&h=800&fit=crop"
+          alt="HOOD Graphic Tee" />
+        <div class="featured-card-info">
+          <h3>Glitch Tee</h3>
+          <p>Drop-shoulder print culture</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Brand Story ========== -->
+  <section class="section" id="story">
+    <div class="brand-story">
+      <div class="brand-story-text reveal">
+        <p class="section-label">Our DNA</p>
+        <h2>Built for the Streets</h2>
+        <p>HOOD isn't just a brand — it's a movement. Born from the raw energy of city streets and late-night skate
+          parks, we craft pieces for those who refuse to blend in.</p>
+        <p>Every stitch tells a story of rebellion, creativity, and unapologetic self-expression. We don't follow trends
+          — we start them.</p>
+        <a href="shop.html" class="btn-secondary">Explore the Collection</a>
+      </div>
+      <div class="brand-story-image reveal">
+        <img src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?w=600&h=750&fit=crop"
+          alt="HOOD streetwear lifestyle" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Footer ========== -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">HOOD</a>
+        <p>Streetwear that speaks louder than words. Join the movement and own your street.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <a href="shop.html">Hoodies</a>
+        <a href="shop.html">Tees</a>
+        <a href="shop.html">Cargos</a>
+        <a href="shop.html">Sneakers</a>
+      </div>
+      <div class="footer-col">
+        <h4>Brand</h4>
+        <a href="#">About Us</a>
+        <a href="#">Lookbook</a>
+        <a href="#">Sustainability</a>
+      </div>
+      <div class="footer-col">
+        <h4>Help</h4>
+        <a href="contact.html">Contact</a>
+        <a href="#">Shipping</a>
+        <a href="#">Returns</a>
+        <a href="#">FAQ</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 HOOD. All rights reserved.</span>
+      <span>Designed with 🔥</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

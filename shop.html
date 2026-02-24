@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop — HOOD</title>
+    <meta name="description"
+        content="Shop the latest HOOD streetwear drops — hoodies, oversized tees, cargos, and sneakers." />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ========== Preloader ========== -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-logo">HOOD</div>
+        <div class="preloader-bar"></div>
+    </div>
+
+    <!-- ========== Navbar ========== -->
+    <nav class="navbar" id="navbar">
+        <a href="index.html" class="nav-logo">HOOD</a>
+        <div class="nav-hamburger" id="navHamburger">
+            <span></span><span></span><span></span>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html" class="active">Shop</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- ========== Shop Hero ========== -->
+    <section class="shop-hero reveal">
+        <h1>The Collection</h1>
+        <p>Streetwear crafted for the bold and unapologetic</p>
+    </section>
+
+    <!-- ========== Filter Bar ========== -->
+    <div class="filter-bar reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="men">Men</button>
+        <button class="filter-btn" data-filter="women">Women</button>
+        <button class="filter-btn" data-filter="unisex">Unisex</button>
+    </div>
+
+    <!-- ========== Product Grid ========== -->
+    <div class="product-grid" id="productGrid">
+
+        <!-- Product 1 — Nike Hoodie -->
+        <div class="product-card reveal" data-category="unisex">
+            <div class="product-card-image">
+                <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&h=700&fit=crop"
+                    alt="Nike Shadow Hoodie" />
+                <span class="brand-badge">Nike</span>
+            </div>
+            <div class="product-card-body">
+                <h3>Nike Shadow Hoodie</h3>
+                <div class="product-meta">
+                    <span class="product-price">₹4,999</span>
+                    <span class="product-tag">Unisex</span>
+                </div>
+                <button class="btn-add-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Product 2 — Adidas Cargo -->
+        <div class="product-card reveal" data-category="men">
+            <div class="product-card-image">
+                <img src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=600&h=700&fit=crop"
+                    alt="Adidas Neon Cargo Pants" />
+                <span class="brand-badge">Adidas</span>
+            </div>
+            <div class="product-card-body">
+                <h3>Adidas Neon Cargo Pants</h3>
+                <div class="product-meta">
+                    <span class="product-price">₹3,799</span>
+                    <span class="product-tag">Men</span>
+                </div>
+                <button class="btn-add-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Product 3 — Women's Crop Top -->
+        <div class="product-card reveal" data-category="women">
+            <div class="product-card-image">
+                <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600&h=700&fit=crop"
+                    alt="Glitch Crop Top" />
+                <span class="brand-badge">HOOD</span>
+            </div>
+            <div class="product-card-body">
+                <h3>Glitch Crop Top</h3>
+                <div class="product-meta">
+                    <span class="product-price">₹1,999</span>
+                    <span class="product-tag">Women</span>
+                </div>
+                <button class="btn-add-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Product 4 — Puma Tee -->
+        <div class="product-card reveal" data-category="unisex">
+            <div class="product-card-image">
+                <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=600&h=700&fit=crop"
+                    alt="Puma Phantom Oversized Tee" />
+                <span class="brand-badge">Puma</span>
+            </div>
+            <div class="product-card-body">
+                <h3>Puma Phantom Oversized Tee</h3>
+                <div class="product-meta">
+                    <span class="product-price">₹2,499</span>
+                    <span class="product-tag">Unisex</span>
+                </div>
+                <button class="btn-add-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Product 5 — Jordan Sneakers -->
+        <div class="product-card reveal" data-category="men">
+            <div class="product-card-image">
+                <img src="https://images.unsplash.com/photo-1552346154-21d32810aba3?w=600&h=700&fit=crop"
+                    alt="Jordan Blaze High-Tops" />
+                <span class="brand-badge">Jordan</span>
+            </div>
+            <div class="product-card-body">
+                <h3>Jordan Blaze High-Tops</h3>
+                <div class="product-meta">
+                    <span class="product-price">₹12,999</span>
+                    <span class="product-tag">Men</span>
+                </div>
+                <button class="btn-add-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Product 6 — Women's Hoodie Dress -->
+        <div class="product-card reveal" data-category="women">
+            <div class="product-card-image">
+                <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=600&h=700&fit=crop"
+                    alt="Nike Aura Hoodie Dress" />
+                <span class="brand-badge">Nike</span>
+            </div>
+            <div class="product-card-body">
+                <h3>Nike Aura Hoodie Dress</h3>
+                <div class="product-meta">
+                    <span class="product-price">₹5,499</span>
+                    <span class="product-tag">Women</span>
+                </div>
+                <button class="btn-add-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Product 7 — Adidas Windbreaker -->
+        <div class="product-card reveal" data-category="unisex">
+            <div class="product-card-image">
+                <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&h=700&fit=crop"
+                    alt="Adidas Vortex Windbreaker" />
+                <span class="brand-badge">Adidas</span>
+            </div>
+            <div class="product-card-body">
+                <h3>Adidas Vortex Windbreaker</h3>
+                <div class="product-meta">
+                    <span class="product-price">₹6,299</span>
+                    <span class="product-tag">Unisex</span>
+                </div>
+                <button class="btn-add-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Product 8 — Puma Joggers -->
+        <div class="product-card reveal" data-category="men">
+            <div class="product-card-image">
+                <img src="https://images.unsplash.com/photo-1517438476312-10d79c077509?w=600&h=700&fit=crop"
+                    alt="Puma Stealth Joggers" />
+                <span class="brand-badge">Puma</span>
+            </div>
+            <div class="product-card-body">
+                <h3>Puma Stealth Joggers</h3>
+                <div class="product-meta">
+                    <span class="product-price">₹3,299</span>
+                    <span class="product-tag">Men</span>
+                </div>
+                <button class="btn-add-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- ===== NEW WOMEN'S PRODUCTS ===== -->
+
+        <!-- Product 9 — Women's Bodysuit -->
+        <div class="product-card reveal" data-category="women">
+            <div class="product-card-image">
+                <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=600&h=700&fit=crop"
+                    alt="Nike Velvet Bodysuit" />
+                <span class="brand-badge">Nike</span>
+            </div>
+            <div class="product-card-body">
+                <h3>Nike Velvet Bodysuit</h3>
+                <div class="product-meta">
+                    <span class="product-price">₹2,799</span>
+                    <span class="product-tag">Women</span>
+                </div>
+                <button class="btn-add-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Product 10 — Women's Track Jacket -->
+        <div class="product-card reveal" data-category="women">
+            <div class="product-card-image">
+                <img src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=600&h=700&fit=crop"
+                    alt="Adidas Retro Track Jacket" />
+                <span class="brand-badge">Adidas</span>
+            </div>
+            <div class="product-card-body">
+                <h3>Adidas Retro Track Jacket</h3>
+                <div class="product-meta">
+                    <span class="product-price">₹4,499</span>
+                    <span class="product-tag">Women</span>
+                </div>
+                <button class="btn-add-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Product 11 — Women's Oversized Tee -->
+        <div class="product-card reveal" data-category="women">
+            <div class="product-card-image">
+                <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=600&h=700&fit=crop"
+                    alt="HOOD Neon Oversized Tee" />
+                <span class="brand-badge">HOOD</span>
+            </div>
+            <div class="product-card-body">
+                <h3>Neon Oversized Tee</h3>
+                <div class="product-meta">
+                    <span class="product-price">₹1,799</span>
+                    <span class="product-tag">Women</span>
+                </div>
+                <button class="btn-add-cart">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- Product 12 — Women's Sports Bra Set -->
+        <div class="product-card reveal" data-category="women">
+            <div class="product-card-image">
+                <img src="https://images.unsplash.com/photo-1518459031867-a89b944bffe4?w=600&h=700&fit=crop"
+                    alt="Puma Street Sports Set" />
+                <span class="brand-badge">Puma</span>
+            </div>
+            <div class="product-card-body">
+                <h3>Puma Street Sports Set</h3>
+                <div class="product-meta">
+                    <span class="product-price">₹3,499</span>
+                    <span class="product-tag">Women</span>
+                </div>
+                <button class="btn-add-cart">Add to Cart</button>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ========== Footer ========== -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="nav-logo">HOOD</a>
+                <p>Streetwear that speaks louder than words. Join the movement and own your street.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Shop</h4>
+                <a href="shop.html">Hoodies</a>
+                <a href="shop.html">Tees</a>
+                <a href="shop.html">Cargos</a>
+                <a href="shop.html">Sneakers</a>
+            </div>
+            <div class="footer-col">
+                <h4>Brand</h4>
+                <a href="#">About Us</a>
+                <a href="#">Lookbook</a>
+                <a href="#">Sustainability</a>
+            </div>
+            <div class="footer-col">
+                <h4>Help</h4>
+                <a href="contact.html">Contact</a>
+                <a href="#">Shipping</a>
+                <a href="#">Returns</a>
+                <a href="#">FAQ</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>&copy; 2026 HOOD. All rights reserved.</span>
+            <span>Designed with 🔥</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
